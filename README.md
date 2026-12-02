@@ -69,4 +69,4 @@ The repo was built with Claude and Cursor, and the guidance they follow is part 
 
 ## Not covered
 
-No React Native app (the core package is written to be reusable by one), no GraphQL layer, no Elasticsearch/Redis/ClickHouse (search is a database query; there is no cache or analytics store), no auth, and no distributor integrations (the seed data is fictional).
+This repo has no Elasticsearch, Redis, or ClickHouse (search is a database query; there is no cache or analytics store), no auth, and no distributor integrations (the seed data is fictional).
