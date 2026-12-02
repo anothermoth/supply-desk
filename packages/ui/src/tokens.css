@@ -1,0 +1,33 @@
+/* Design tokens. Components read these variables; raw colors live only in this file. */
+:root {
+  --sd-color-bg: #ffffff;
+  --sd-color-surface: #f4f6f8;
+  --sd-color-text: #14202b;
+  --sd-color-muted: #4a5865;
+  --sd-color-border: #c7d0d9;
+  --sd-color-primary: #0b5cad;
+  --sd-color-primary-text: #ffffff;
+  --sd-color-success: #146c3a;
+  --sd-color-warning-bg: #fff4d6;
+  --sd-color-warning-text: #5c4300;
+  --sd-color-focus: #ff9d00;
+  --sd-space-1: 4px; --sd-space-2: 8px; --sd-space-3: 12px; --sd-space-4: 16px;
+  --sd-radius: 6px;
+  --sd-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.sd-btn, .sd-input, .sd-badge { font-family: var(--sd-font); border-radius: var(--sd-radius); }
+.sd-btn { background: var(--sd-color-primary); color: var(--sd-color-primary-text); border: 0; padding: var(--sd-space-2) var(--sd-space-4); min-height: 40px; cursor: pointer; font-size: 1rem; }
+.sd-btn[data-variant="secondary"] { background: transparent; color: var(--sd-color-primary); border: 1px solid var(--sd-color-primary); }
+.sd-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.sd-btn:focus-visible, .sd-input:focus-visible, [data-sd-focus]:focus-visible { outline: 3px solid var(--sd-color-focus); outline-offset: 2px; }
+.sd-field { display: grid; gap: var(--sd-space-1); font-family: var(--sd-font); color: var(--sd-color-text); }
+.sd-field > label { font-weight: 600; }
+.sd-input { border: 1px solid var(--sd-color-border); padding: var(--sd-space-2) var(--sd-space-3); min-height: 40px; font-size: 1rem; background: var(--sd-color-bg); color: var(--sd-color-text); }
+.sd-hint, .sd-error { font-size: 0.875rem; }
+.sd-hint { color: var(--sd-color-muted); }
+.sd-error { color: #a1182b; }
+.sd-badge { display: inline-block; padding: 2px var(--sd-space-2); font-size: 0.8125rem; background: var(--sd-color-surface); color: var(--sd-color-text); }
+.sd-badge[data-tone="success"] { background: #dff3e6; color: var(--sd-color-success); }
+.sd-badge[data-tone="warning"] { background: var(--sd-color-warning-bg); color: var(--sd-color-warning-text); }
+.sd-vlist { overflow-y: auto; position: relative; border: 1px solid var(--sd-color-border); border-radius: var(--sd-radius); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }

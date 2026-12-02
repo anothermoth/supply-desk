@@ -1,0 +1,36 @@
+{
+  "name": "supply-desk",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check:rules": "node scripts/check-fe-rules.mjs",
+    "check:bundle": "npm run build -w web && node scripts/check-bundle.mjs",
+    "check": "npm run typecheck && npm run check:rules && npm test"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8",
+    "vitest-axe": "^0.1.0"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

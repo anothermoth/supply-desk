@@ -1,0 +1,13 @@
+---
+description: Frontend conventions for the React/TypeScript packages
+globs: ["packages/**/*.{ts,tsx}", "web/**/*.{ts,tsx}"]
+alwaysApply: false
+---
+
+- Follow `.claude/skills/frontend-best-practices/SKILL.md`; it is the single source of truth for these rules.
+- Server state: React Query, filters in the query key. No fetched data in `useState`.
+- Money: integer cents, `formatCents` at the display edge.
+- Lists from the server are windowed with `VirtualList`.
+- UI: use `@sd/ui` components; colors and spacing from tokens, never hex values.
+- Clickable = `<button>`/`<a>`. Inputs = `TextField`. Add an axe test for new UI.
+- Finish with `npm run check`.
